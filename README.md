@@ -4,6 +4,7 @@
 **Author:** Nelly Mogere  
 **Dataset:** Crop Yield Dataset (Kaggle, 1M records)  
 **Date:** June 2025
+**Dashboard** https://rhea-crop-recommendations-tzn9ps8dvzseokvupsefby.streamlit.app/
 
 ## Project Overview
 
